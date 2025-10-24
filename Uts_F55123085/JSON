@@ -1,0 +1,12 @@
+{
+  "status": "success",
+  "total": 5,
+  "hasil": [
+    { "shape": "persegi", "luas": 16 },
+    { "shape": "persegi panjang", "luas": 15 },
+    { "shape": "segitiga", "luas": 12 },
+    { "shape": "lingkaran", "luas": 153.93804002589985 },
+    { "shape": "layang-layang", "error": "Bentuk 'layang-layang' tidak dikenali" }
+  ]
+}
+
